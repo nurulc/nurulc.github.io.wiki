@@ -4,6 +4,11 @@
 
 ## What is identity managemnt
 
+Identity management is a very broad term, and its meaning is as much audience dependent. Broadly speaking it is the ability to manage the actors who can view or change information in your organization. So rather than using abstract terms, we will simply define identities into two broad categorives:
+
+- Poeple
+- Systems/software
+
 ## Why is it so important
 
 ## Cyber security framework
