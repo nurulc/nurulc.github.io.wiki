@@ -5,10 +5,10 @@
 The purpose of this wiki on identity and access management is to give a no nonsense explanation of Identity and access management and to give a road-map for implementing a comprehensive Identity and Access management (IAM) plan for your organization. 
 
 * Assessment
-** Self assessment questionnaire
-** Step by step guide through the questions
-** Who should answer the questions
-** How to determine hones answers
+ * Self assessment questionnaire
+ * Step by step guide through the questions
+ * Who should answer the questions
+ * How to determine hones answers
 
 The guide will follow a simple step by step scheme, that you will be able to use as your starting point for the transformation.
 
