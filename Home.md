@@ -1,13 +1,19 @@
-Identity and Access Managemnt
+# Identity and Access Managemnt
 
-Introduction
+## Introduction
 
-What is identity managemnt
+## What is identity managemnt
 
-Why is it so important
+## Why is it so important
 
-Cyber security
+## Cyber security framework
 
-Authentication
+### Governance
+### Organization structure
+
+### Authoratative sources of identity
+
+
+## Authentication
 
 
