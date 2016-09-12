@@ -7,8 +7,9 @@ The purpose of this wiki on identity and access management is to give a no nonse
 * Assessment
  * Self assessment questionnaire
  * Step by step guide through the questions
- * Who should answer the questions
- * How to determine hones answers
+* Evaluating the assessment
+ * How the rating system works
+ * How to use the rating to plan you actions
 
 The guide will follow a simple step by step scheme, that you will be able to use as your starting point for the transformation.
 
