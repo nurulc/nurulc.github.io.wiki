@@ -12,6 +12,10 @@ Ponto arma. Solos sacra verba vacuus appellare quid fuit; fulmen vires en et
 lenius urbe laborum.
 
 * People
+ * Employees
+ * Contractors
+ * Customers
+ * Business partners
 * Systems
  * Applications
  * Databases
