@@ -2,6 +2,13 @@
 
 ## Introduction
 
+The purpose of this wiki on identity and access management is to give a no nonsence explanation of Identity and access managemnt and to give a road-map for implementing a comprehensive Identity and Access management (IAM) plan for your organization. 
+
+- Assessment
+- Se
+
+The guide will follow a simple step by step scheme, that you will be able to use as your starting point for the transformation.
+
 ## What is identity managemnt
 
 Identity management is a very broad term, and its meaning is as much audience dependent. Broadly speaking it is the ability to manage the actors who can view or change information in your organization. So rather than using abstract terms, we will simply define identities into two broad categorives:
